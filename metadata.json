@@ -1,0 +1,5 @@
+{
+  "name": "Copy Checker – AI-Powered Answer Sheet Evaluator",
+  "description": "An AI-powered tool for teachers to automatically evaluate student answer sheets. Upload an answer sheet and an answer key to receive a detailed evaluation, score, and constructive feedback.",
+  "requestFramePermissions": []
+}
